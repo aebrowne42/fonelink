@@ -1,0 +1,41 @@
+# Build output
+bin/
+obj/
+build/
+dist/
+.gradle/
+.kotlin/
+
+# Machine-specific settings and IDE files
+local.properties
+.idea/
+.vs/
+.vscode/
+*.iml
+*.user
+
+# Signing keys, certificates and secrets: never publish these
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+keystore.properties
+.env*
+
+# fonelink's own runtime data, in case it is ever copied here
+pc.cer
+phone.txt
+*.part
+
+# Crash dumps, logs and OS clutter
+*.log
+*.hprof
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local AI assistant settings
+.claude/
+CLAUDE.local.md

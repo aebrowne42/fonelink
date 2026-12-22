@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../pc/Identity.cs;../pc/Pairing.cs;../pc/Channel.cs;../pc/Inbox.cs;../pc/Server.cs" />
+  </ItemGroup>
+</Project>
